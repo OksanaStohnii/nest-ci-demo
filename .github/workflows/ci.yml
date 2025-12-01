@@ -32,9 +32,3 @@ jobs:
 
       - name: Run e2e tests
         run: npm run test:e2e
-
-      - name: Cache Node modules
-  uses: actions/cache@v3
-  with:
-    path: ~/.npm
-    key: $-node-$
